@@ -1,0 +1,10 @@
+现在已经很完美了，只是运行结果的对话栏不太好看，我希望你你能调整一下界面，改善用户对话体验，把以下部分删掉：POSTGRES_URI: postgresql://postgres:Lx138717.@localhost:5432/postgres?sslmode=disable
+REDIS_URL: redis://localhost:6379/0
+说明：
+1. 短期记忆使用 PostgresSaver
+2. 长期记忆使用 PostgresStore
+3. 工具调用结果使用 Redis 缓存
+4. 首次运行可设置环境变量 INIT_POSTGRES_SCHEMA=true 初始化表结构
+Redis: 已连接，地址=redis://localhost:6379/0。你可以把redis已连接放入这个部分里边，把地址给隐藏起来，让我知道POSTGRES和REDIS_URL都成功连接上了：============================================================
+      小智 - Postgres 记忆 + Redis 工具缓存版
+============================================================
